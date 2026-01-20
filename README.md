@@ -3,6 +3,12 @@ The API exposes structured endpoints for creating, retrieving, and updating cour
 
 The service uses a relational SQL database to store and organize data and is designed as a self-contained backend application that serves as a focused implementation of a REST API.
 
+What this project demonstrates:
+- Implementation of a RESTful API using Node.js and Express
+- Adherence to a CRUD-oriented API design model
+- Integration of a relational SQL database with a RESTful API
+- Use of structured routing and standard HTTP methods in a backend service
+
 client - Includes all frontend functionality like html pages and frontend js
 
 rest_api - Includes all backend functionality for the rest api such as routes, controllers, models, as well as db.js and server.js
