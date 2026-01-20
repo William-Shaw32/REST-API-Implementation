@@ -1,0 +1,41 @@
+<!-- This is the html file for the grades summary page -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Grades Summary</title>
+</head>
+<body>
+    <H1>Grades Summary</H1><br>
+    <!-- Course Info -->
+    <H2>
+        <span id="course_code"></span>
+        <span id="course_name"></span>
+    </H2>
+    <!-- Table to display student grades -->
+    <table border="1" cellspacing="0" cellpadding="6" style="text-align: center;">
+        <thead>
+            <tr>
+                <th>First Name</th>
+                <th>Last Name</th>
+                <th>Student ID</th>
+                <th>Grade</th>
+            </tr>
+        </thead>
+        <tbody id="grades_summary_table_body"></tbody> <!-- Table body dynamically printed -->
+    </table>
+    <!-- Template for the table body -->
+    <template id="grades_summary_table_template">
+        <tr>
+            <td class="first_name"></td>     
+            <td class="last_name"></td> 
+            <td class="student_id"></td> 
+            <td class="grade"></td>
+        </tr>
+    </template>
+    <br><br><br>
+    <script src="/js/display_grades_summary.js"></script>
+    <a href="grades_summary_course_view.html">Return to Courses</a>
+</body>
+</html>

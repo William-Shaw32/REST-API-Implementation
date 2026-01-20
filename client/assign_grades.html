@@ -1,0 +1,69 @@
+<!-- This is the html file for the assign grades page -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Assign Grades</title>
+</head>
+<body>
+    <H1>Assign Grades</H1><br>
+    <!-- Course Info -->
+    <H2>
+        <span id="course_code"></span>
+        <span id="course_name"></span>
+    </H2>
+    <!-- Single form to assign all grades for a course -->
+    <form method="POST" action="/courses/grades">
+        <input type="hidden" name="course_id" id="course_id_input">
+        <!-- Table embedded in form -->
+        <table border="1" cellspacing="0" cellpadding="6" style="text-align: center;">
+            <thead>
+                <tr>
+                    <th>First Name</th>
+                    <th>Last Name</th>
+                    <th>Student ID</th>
+                    <th>Grade</th>
+                </tr>
+            </thead>
+            <tbody id="grades_summary_table_body"></tbody> <!-- Table body dynamically printed -->
+        </table>
+        <!-- Template for the table body -->
+        <template id="grades_summary_table_template">
+            <tr>
+                <input type="hidden" class="student_id_input">
+                <td class="first_name"></td>     
+                <td class="last_name"></td> 
+                <td class="student_id"></td> 
+                <!-- Grade input drop down -->
+                <td>
+                    <select class = "grade">
+                    <option value="A+">A+</option>
+                    <option value="A">A</option>
+                    <option value="A-">A-</option>
+                    <option value="B+">B+</option>
+                    <option value="B">B</option>
+                    <option value="B-">B-</option>
+                    <option value="C+">C+</option>
+                    <option value="C">C</option>
+                    <option value="C-">C-</option>
+                    <option value="D+">D+</option>
+                    <option value="D">D</option>
+                    <option value="D-">D-</option>
+                    <option value="F">F</option>
+                    <option value="IP">IP</option>
+                </select>
+                </td>
+            </tr>
+        </template>
+        <br><br>
+        <div style="display:flex; align-items:center; gap:10px;">
+            <button type="submit">Assign Grades</button>
+            <div id="msg_div"></div> <!-- Status message container -->
+        </div>
+    </form>
+    <br><br><br>
+    <script src="/js/display_assign_grades.js"></script>
+    <a href="assign_grades_course_view.html">Return to Courses</a>
+</body>
+</html>

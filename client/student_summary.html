@@ -1,0 +1,36 @@
+<!-- This is the html file for the student summary page -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Student Summary</title>
+</head>
+<body>
+    <H1>Student Summary</H1><br>
+    <H2>Retrieve Student Course Summary</H2>
+    <!-- Form to retrieve all courses a student is taking -->
+    <form method="GET" action="/student_summary.html">
+        <label for="student_id">Student ID: </label>
+        <input type="text" name="student_id" id="student_id"><br><br>
+        <div style="display:flex; align-items:center; gap:10px;">
+            <button type="submit">Search</button>
+            <div id="msg_div"></div>
+        </div>
+    </form>
+    <H3>
+        <span id="first_name_out"></span>
+        <span id="last_name_out"></span>
+        <span id="student_id_out"></span>
+    </H3>
+    <ul id="student_summary_list"></ul> <!-- List container for student courses -->
+    <!-- Template for the list items-->
+    <template id="student_summary_template">
+        <li><span class="course_code"></span> — <span class="course_name"></span></li>
+    </template>
+    <br><br><br>
+    <script src="/js/student_summary_form_handler.js"></script> <!-- Script to handler status messages -->
+    <script src="/js/display_student_summary.js"></script> <!-- Script to display the courses dynamically -->
+    <a href="home.html">Return to Home Page</a>
+</body>
+</html>

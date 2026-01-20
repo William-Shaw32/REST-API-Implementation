@@ -1,0 +1,39 @@
+<!-- This is the html file for the enroll students page -->
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Enroll Students</title>
+</head>
+<body>
+    <H1>Enroll Students</H1><br>
+    <H2>My Courses</H2>
+    <div id="enroll_forms_container"></div> <!-- Container to store dynamically printed forms -->
+    <!-- Template for a single course GET form -->
+    <template id="enroll_form_template">
+        <form method="POST" action="/enrollments">
+            <hr>
+            <h3>
+                <span class="course_code"></span> — 
+                <span class="course_name"></span>
+            </h3>
+            <input type="hidden" name="course_id" class="course_id">
+            <label>
+                Student ID:
+                <input type="text" name="student_id">
+            </label><br><br>
+            <div style="display:flex; align-items:center; gap:10px;">
+                <button type="submit">Enroll</button>
+                <div class="msg_div"></div> <!-- Status message container -->
+            </div>
+        </form>
+        <br>
+    </template>
+    <script src="/js/enroll_form_handler.js"></script> <!-- Script to handle status messages -->
+    <script src="/js/display_enroll_forms.js"></script> <!-- Script to display the courses dynamically -->
+    <hr><br><br>
+    <a href="home.html">Return to Home Page</a>
+</body>
+</html>

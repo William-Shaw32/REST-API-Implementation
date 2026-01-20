@@ -1,0 +1,31 @@
+<!-- This is the html file for viewing a listing of courses as get forms (Grades Summary Version) -->
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Grades Summary Course View</title>
+</head>
+<body>
+    <H1>Grades Summaary</H1><br>
+    <H2>My Courses</H2>
+    <div id="select_forms_container"></div> <!-- Container to store dynamically printed forms -->
+    <!-- Template for a single course GET form -->
+    <template id="select_form_template">
+        <form method="GET" action="/grades_summary.html">
+            <hr>
+            <h3>
+                <span class="course_code"></span> — 
+                <span class="course_name"></span>
+            </h3>
+            <input type="hidden" name="course_id" class="course_id">
+            <button type="submit">View Grades</button>
+        </form>
+        <br>
+    </template>
+    <script src="/js/display_courses.js"></script>
+    <hr><br><br>
+    <a href="home.html">Return to Home Page</a>
+</body>
+</html>
