@@ -1,13 +1,7 @@
 This repository contains a RESTful backend service for managing student course and grade data, built using Node.js and Express. 
 The API exposes structured endpoints for creating, retrieving, and updating course-related records. 
 
-The service uses a relational SQL database to store and organize data and is designed as a self-contained backend application that serves as a focused implementation of a REST API.
-
-What this project demonstrates:
-- Implementation of a RESTful API using Node.js and Express
-- Adherence to a CRUD-oriented API design model
-- Integration of a relational SQL database with a RESTful API
-- Use of structured routing and standard HTTP methods in a backend service
+The service uses a relational SQL database to store and organize data and is designed as a self-contained backend application that serves as an exercise in implementing a REST API.
 
 This project was developed in an academic setting as part of an enterprise web development course. 
 While it follows a three-tiered architecture, the project was developed primarily as a backend exercise focused on designing and implementing RESTful APIs.
